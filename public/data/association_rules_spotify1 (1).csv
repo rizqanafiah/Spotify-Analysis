@@ -1,0 +1,139 @@
+antecedents_str,consequents_str,support,confidence,lift
+"Time_Night, Mood_Relaxation and stress relief, Sadness or melancholy",Content_Music,0.051923076923076926,1.0,1.2682926829268293
+"Mood_Relaxation and stress relief, Uplifting and motivational, Sadness or melancholy, Social gatherings or parties",Content_Music,0.0673076923076923,1.0,1.2682926829268293
+"Time_Night, Mood_Relaxation and stress relief, Uplifting and motivational, Sadness or melancholy, Social gatherings or parties",Content_Music,0.057692307692307696,1.0,1.2682926829268293
+"Time_Night, Genre_Pop",Content_Music,0.11923076923076924,0.96875,1.228658536585366
+"Mood_Relaxation and stress relief, Genre_Pop",Content_Music,0.05576923076923077,0.9666666666666667,1.2260162601626017
+"Time_Night, Mood_Relaxation and stress relief, Genre_Melody",Content_Music,0.1596153846153846,0.9540229885057471,1.2099803756658256
+"Time_Night, Genre_Melody",Content_Music,0.3384615384615385,0.9513513513513514,1.20659195781147
+"Mood_Relaxation and stress relief, Genre_Melody",Content_Music,0.2326923076923077,0.9453125,1.1989329268292683
+Genre_Pop,Content_Music,0.15384615384615385,0.9411764705882353,1.1936872309899569
+"Time_Night, Mood_Relaxation and stress relief",Content_Music,0.24423076923076922,0.9407407407407407,1.1931345980126467
+Time_Night,Content_Music,0.5634615384615385,0.9391025641025641,1.1910569105691058
+Genre_Melody,Content_Music,0.45384615384615384,0.9111969111969112,1.1556643751765703
+"Mood_Relaxation and stress relief, Sadness or melancholy",Content_Music,0.057692307692307696,0.9090909090909092,1.1529933481152994
+Mood_Relaxation and stress relief,Content_Music,0.3403846153846154,0.9076923076923077,1.151219512195122
+"Content_Music, Mood_Relaxation and stress relief, Sadness or melancholy",Time_Night,0.051923076923076926,0.9,1.5
+"Time_Night, Mood_Relaxation and stress relief, Uplifting and motivational",Content_Music,0.05384615384615385,0.875,1.1097560975609757
+"Mood_Relaxation and stress relief, Uplifting and motivational",Content_Music,0.07307692307692308,0.8636363636363636,1.0953436807095345
+"Mood_Relaxation and stress relief, Uplifting and motivational, Sadness or melancholy, Social gatherings or parties",Time_Night,0.057692307692307696,0.8571428571428572,1.4285714285714288
+"Mood_Relaxation and stress relief, Uplifting and motivational, Sadness or melancholy, Social gatherings or parties","Time_Night, Content_Music",0.057692307692307696,0.8571428571428572,1.5212091662603608
+"Mood_Relaxation and stress relief, Uplifting and motivational, Sadness or melancholy, Social gatherings or parties, Content_Music",Time_Night,0.057692307692307696,0.8571428571428572,1.4285714285714288
+"Mood_Relaxation and stress relief, Time_Morning",Content_Music,0.057692307692307696,0.8333333333333334,1.056910569105691
+"Mood_Relaxation and stress relief, Sadness or melancholy","Time_Night, Content_Music",0.051923076923076926,0.8181818181818182,1.452063295066708
+"Mood_Relaxation and stress relief, Sadness or melancholy",Time_Night,0.051923076923076926,0.8181818181818182,1.3636363636363638
+"Time_Morning, Genre_Melody",Content_Music,0.057692307692307696,0.8108108108108109,1.028345418589321
+"Time_Afternoon, Genre_Melody",Content_Music,0.057692307692307696,0.8108108108108109,1.028345418589321
+"Genre_Pop, Content_Music",Time_Night,0.11923076923076924,0.775,1.2916666666666667
+Genre_Pop,Time_Night,0.12307692307692308,0.7529411764705882,1.2549019607843137
+"Content_Music, Genre_Melody",Time_Night,0.3384615384615385,0.7457627118644068,1.2429378531073447
+"Mood_Relaxation and stress relief, Uplifting and motivational, Content_Music",Time_Night,0.05384615384615385,0.7368421052631579,1.2280701754385965
+Genre_Pop,"Time_Night, Content_Music",0.11923076923076924,0.7294117647058824,1.2945191728568561
+"Mood_Relaxation and stress relief, Uplifting and motivational",Time_Night,0.06153846153846154,0.7272727272727273,1.2121212121212122
+"Mood_Relaxation and stress relief, Content_Music",Time_Night,0.24423076923076922,0.7175141242937852,1.1958568738229756
+Content_Music,Time_Night,0.5634615384615385,0.7146341463414634,1.1910569105691058
+Genre_Melody,Time_Night,0.3557692307692308,0.7142857142857143,1.1904761904761905
+"Genre_classical, Time_Afternoon",Content_Podcast,0.05384615384615385,0.7,3.309090909090909
+Mood_Relaxation and stress relief,Time_Night,0.25961538461538464,0.6923076923076924,1.153846153846154
+"Mood_Relaxation and stress relief, Content_Music, Genre_Melody",Time_Night,0.1596153846153846,0.6859504132231404,1.143250688705234
+"Mood_Relaxation and stress relief, Content_Music",Genre_Melody,0.2326923076923077,0.6836158192090396,1.372510525052898
+"Mood_Relaxation and stress relief, Genre_Melody",Time_Night,0.1673076923076923,0.6796874999999999,1.1328124999999998
+Genre_Melody,"Time_Night, Content_Music",0.3384615384615385,0.6795366795366795,1.2060036633415472
+Mood_Relaxation and stress relief,Genre_Melody,0.24615384615384617,0.6564102564102564,1.3178893178893178
+"Time_Night, Mood_Relaxation and stress relief, Content_Music",Genre_Melody,0.1596153846153846,0.6535433070866141,1.3121332806372175
+Mood_Relaxation and stress relief,"Time_Night, Content_Music",0.24423076923076922,0.6512820512820513,1.1558589306029579
+"Mood_Relaxation and stress relief, Genre_Melody","Time_Night, Content_Music",0.1596153846153846,0.6484374999999999,1.1508105802047779
+"Time_Night, Mood_Relaxation and stress relief",Genre_Melody,0.1673076923076923,0.6444444444444444,1.2938652938652937
+"Mood_Relaxation and stress relief, Uplifting and motivational","Time_Night, Content_Music",0.05384615384615385,0.6363636363636364,1.1293825628296619
+Mood_Relaxation and stress relief,"Content_Music, Genre_Melody",0.2326923076923077,0.6205128205128205,1.3672316384180792
+Genre_Rap,Content_Podcast,0.06538461538461539,0.6181818181818183,2.9223140495867774
+"Time_Night, Mood_Relaxation and stress relief","Content_Music, Genre_Melody",0.1596153846153846,0.6148148148148147,1.3546767106089137
+"Time_Night, Content_Music",Genre_Melody,0.3384615384615385,0.6006825938566553,1.2060036633415474
+Mood_Sadness or melancholy,Time_Afternoon,0.06346153846153846,0.6,2.6666666666666665
+"Genre_classical, Content_Podcast",Time_Afternoon,0.05384615384615385,0.5957446808510639,2.6477541371158395
+Time_Night,Genre_Melody,0.3557692307692308,0.592948717948718,1.1904761904761905
+"Mood_Relaxation and stress relief, Uplifting and motivational",Genre_Melody,0.05,0.5909090909090909,1.1863811863811864
+Mood_Sadness or melancholy,Content_Podcast,0.06153846153846154,0.5818181818181819,2.7504132231404963
+Content_Music,Genre_Melody,0.45384615384615384,0.575609756097561,1.1556643751765705
+Time_Night,"Content_Music, Genre_Melody",0.3384615384615385,0.5641025641025642,1.242937853107345
+Genre_classical,Content_Podcast,0.09038461538461538,0.5402298850574713,2.5538140020898643
+Content_Podcast,Time_Afternoon,0.11153846153846154,0.5272727272727273,2.343434343434344
+Genre_Rap,Time_Afternoon,0.05576923076923077,0.5272727272727273,2.343434343434344
+"Content_Music, Time_Morning",Genre_Melody,0.057692307692307696,0.5172413793103449,1.038476900545866
+"Content_Music, Time_Morning",Mood_Relaxation and stress relief,0.057692307692307696,0.5172413793103449,1.3793103448275863
+"Content_Music, Genre_Melody",Mood_Relaxation and stress relief,0.2326923076923077,0.5127118644067796,1.367231638418079
+"Time_Afternoon, Content_Music",Genre_Melody,0.057692307692307696,0.5084745762711864,1.0208755971467836
+Time_Afternoon,Content_Podcast,0.11153846153846154,0.49572649572649574,2.3434343434343434
+Genre_Melody,Mood_Relaxation and stress relief,0.24615384615384617,0.4942084942084942,1.3178893178893178
+Mood_Uplifting and motivational,Content_Podcast,0.06346153846153846,0.49253731343283585,2.328358208955224
+"Content_Podcast, Time_Afternoon",Genre_classical,0.05384615384615385,0.4827586206896552,2.8854538248117323
+"Time_Night, Content_Music, Genre_Melody",Mood_Relaxation and stress relief,0.1596153846153846,0.471590909090909,1.2575757575757573
+"Time_Night, Genre_Melody",Mood_Relaxation and stress relief,0.1673076923076923,0.47027027027027024,1.254054054054054
+"Mood_Relaxation and stress relief, Content_Music","Time_Night, Genre_Melody",0.1596153846153846,0.46892655367231634,1.3180638265384026
+Genre_Melody,"Mood_Relaxation and stress relief, Content_Music",0.2326923076923077,0.4671814671814672,1.372510525052898
+Genre_classical,Time_Afternoon,0.07692307692307693,0.4597701149425288,2.0434227330779056
+"Time_Night, Genre_Melody","Mood_Relaxation and stress relief, Content_Music",0.1596153846153846,0.4486486486486486,1.3180638265384026
+Mood_Relaxation and stress relief,"Time_Night, Genre_Melody",0.1673076923076923,0.4461538461538461,1.254054054054054
+"Time_Night, Content_Music",Mood_Relaxation and stress relief,0.24423076923076922,0.4334470989761092,1.1558589306029579
+Time_Night,Mood_Relaxation and stress relief,0.25961538461538464,0.43269230769230776,1.153846153846154
+Content_Music,Mood_Relaxation and stress relief,0.3403846153846154,0.4317073170731708,1.151219512195122
+Content_Music,"Time_Night, Genre_Melody",0.3384615384615385,0.4292682926829269,1.20659195781147
+Content_Podcast,Genre_classical,0.09038461538461538,0.42727272727272725,2.5538140020898643
+Mood_Relaxation and stress relief,"Time_Night, Content_Music, Genre_Melody",0.1596153846153846,0.4256410256410256,1.2575757575757576
+Time_Night,"Mood_Relaxation and stress relief, Content_Music",0.24423076923076922,0.40705128205128205,1.1958568738229756
+Time_Morning,Mood_Relaxation and stress relief,0.06923076923076923,0.39560439560439564,1.054945054945055
+Mood_Uplifting and motivational,Time_Morning,0.05,0.3880597014925374,2.217484008528785
+Mood_Uplifting and motivational,Genre_classical,0.05,0.3880597014925374,2.319437296277235
+Time_Morning,Content_Podcast,0.06346153846153846,0.3626373626373626,1.7142857142857142
+"Content_Music, Genre_Melody","Time_Night, Mood_Relaxation and stress relief",0.1596153846153846,0.35169491525423724,1.3546767106089137
+Time_Afternoon,Genre_classical,0.07692307692307693,0.3418803418803419,2.0434227330779056
+Genre_Pop,"Mood_Relaxation and stress relief, Content_Music",0.05576923076923077,0.3411764705882353,1.0023263542705219
+Genre_Melody,"Time_Night, Mood_Relaxation and stress relief",0.1673076923076923,0.3359073359073359,1.2938652938652937
+Genre_classical,"Content_Podcast, Time_Afternoon",0.05384615384615385,0.32183908045977017,2.8854538248117323
+Genre_Melody,"Time_Night, Mood_Relaxation and stress relief, Content_Music",0.1596153846153846,0.32046332046332043,1.3121332806372175
+Content_Music,"Time_Night, Mood_Relaxation and stress relief",0.24423076923076922,0.3097560975609756,1.1931345980126467
+Content_Podcast,Genre_Rap,0.06538461538461539,0.30909090909090914,2.9223140495867774
+Content_Podcast,Mood_Uplifting and motivational,0.06346153846153846,0.3,2.328358208955224
+Content_Podcast,Time_Morning,0.06346153846153846,0.3,1.7142857142857144
+Genre_classical,Mood_Uplifting and motivational,0.05,0.2988505747126437,2.319437296277235
+Content_Music,"Mood_Relaxation and stress relief, Genre_Melody",0.2326923076923077,0.29512195121951224,1.1989329268292683
+Content_Podcast,Mood_Sadness or melancholy,0.06153846153846154,0.29090909090909095,2.7504132231404963
+Time_Morning,Mood_Uplifting and motivational,0.05,0.28571428571428575,2.217484008528785
+"Time_Night, Content_Music","Mood_Relaxation and stress relief, Genre_Melody",0.1596153846153846,0.2832764505119454,1.150810580204778
+Time_Afternoon,Mood_Sadness or melancholy,0.06346153846153846,0.28205128205128205,2.6666666666666665
+Time_Night,"Mood_Relaxation and stress relief, Genre_Melody",0.1673076923076923,0.27884615384615385,1.1328125
+Time_Night,"Mood_Relaxation and stress relief, Content_Music, Genre_Melody",0.1596153846153846,0.266025641025641,1.143250688705234
+Content_Podcast,"Genre_classical, Time_Afternoon",0.05384615384615385,0.2545454545454546,3.309090909090909
+Time_Afternoon,Genre_Rap,0.05576923076923077,0.24786324786324787,2.3434343434343434
+Time_Afternoon,"Genre_classical, Content_Podcast",0.05384615384615385,0.23931623931623933,2.6477541371158395
+"Time_Night, Content_Music",Genre_Pop,0.11923076923076924,0.21160409556313994,1.2945191728568561
+Time_Night,Genre_Pop,0.12307692307692308,0.20512820512820515,1.254901960784314
+Content_Music,"Time_Night, Mood_Relaxation and stress relief, Genre_Melody",0.1596153846153846,0.2024390243902439,1.2099803756658256
+Time_Night,"Genre_Pop, Content_Music",0.11923076923076924,0.19871794871794873,1.2916666666666667
+Content_Music,Genre_Pop,0.15384615384615385,0.1951219512195122,1.1936872309899569
+Mood_Relaxation and stress relief,Time_Morning,0.06923076923076923,0.18461538461538463,1.054945054945055
+"Mood_Relaxation and stress relief, Content_Music",Genre_Pop,0.05576923076923077,0.16384180790960454,1.0023263542705219
+Mood_Relaxation and stress relief,"Content_Music, Time_Morning",0.057692307692307696,0.15384615384615385,1.3793103448275863
+Content_Music,"Time_Night, Genre_Pop",0.11923076923076924,0.15121951219512197,1.228658536585366
+Genre_Melody,"Content_Music, Time_Morning",0.057692307692307696,0.11583011583011583,1.038476900545866
+Genre_Melody,"Time_Afternoon, Content_Music",0.057692307692307696,0.11583011583011583,1.0208755971467836
+Time_Night,"Mood_Relaxation and stress relief, Uplifting and motivational",0.06153846153846154,0.10256410256410257,1.2121212121212122
+"Time_Night, Content_Music","Mood_Relaxation and stress relief, Uplifting and motivational, Sadness or melancholy, Social gatherings or parties",0.057692307692307696,0.10238907849829353,1.521209166260361
+Genre_Melody,"Mood_Relaxation and stress relief, Uplifting and motivational",0.05,0.1003861003861004,1.1863811863811864
+Time_Night,"Mood_Relaxation and stress relief, Uplifting and motivational, Sadness or melancholy, Social gatherings or parties",0.057692307692307696,0.09615384615384616,1.4285714285714288
+Time_Night,"Mood_Relaxation and stress relief, Uplifting and motivational, Sadness or melancholy, Social gatherings or parties, Content_Music",0.057692307692307696,0.09615384615384616,1.4285714285714288
+"Time_Night, Content_Music","Mood_Relaxation and stress relief, Uplifting and motivational",0.05384615384615385,0.09556313993174062,1.1293825628296619
+Content_Music,"Mood_Relaxation and stress relief, Uplifting and motivational",0.07307692307692308,0.0926829268292683,1.0953436807095345
+"Time_Night, Content_Music","Mood_Relaxation and stress relief, Sadness or melancholy",0.051923076923076926,0.09215017064846417,1.4520632950667083
+Time_Night,"Mood_Relaxation and stress relief, Uplifting and motivational, Content_Music",0.05384615384615385,0.08974358974358976,1.2280701754385965
+Time_Night,"Content_Music, Mood_Relaxation and stress relief, Sadness or melancholy",0.051923076923076926,0.08653846153846155,1.5000000000000002
+Time_Night,"Mood_Relaxation and stress relief, Sadness or melancholy",0.051923076923076926,0.08653846153846155,1.363636363636364
+Content_Music,"Mood_Relaxation and stress relief, Uplifting and motivational, Sadness or melancholy, Social gatherings or parties",0.0673076923076923,0.08536585365853658,1.2682926829268293
+Content_Music,"Mood_Relaxation and stress relief, Sadness or melancholy",0.057692307692307696,0.07317073170731708,1.1529933481152996
+Content_Music,"Time_Afternoon, Genre_Melody",0.057692307692307696,0.07317073170731708,1.0283454185893213
+Content_Music,"Time_Morning, Genre_Melody",0.057692307692307696,0.07317073170731708,1.0283454185893213
+Content_Music,"Mood_Relaxation and stress relief, Time_Morning",0.057692307692307696,0.07317073170731708,1.056910569105691
+Content_Music,"Time_Night, Mood_Relaxation and stress relief, Uplifting and motivational, Sadness or melancholy, Social gatherings or parties",0.057692307692307696,0.07317073170731708,1.2682926829268293
+Content_Music,"Mood_Relaxation and stress relief, Genre_Pop",0.05576923076923077,0.07073170731707318,1.2260162601626017
+Content_Music,"Time_Night, Mood_Relaxation and stress relief, Uplifting and motivational",0.05384615384615385,0.06829268292682927,1.1097560975609757
+Content_Music,"Time_Night, Mood_Relaxation and stress relief, Sadness or melancholy",0.051923076923076926,0.06585365853658537,1.2682926829268293
